@@ -1,0 +1,71 @@
+﻿id,kitap,yazar,tema,alinti;
+"1,Hayata Dön,Gülseren Budayıcıoğlu,Öz Şefkat ve Özdeğer,""Kendimize gösterdiğimiz merhamet ve anlayış, dış dünyadaki zorluklara karşı en sağlam kalkanımızdır.""";
+"2,Hayatın Sesi,Gülseren Budayıcıoğlu,Farkındalık ve İç Dünya,""Hayatın gürültüsü arasında kendi iç sesimizi duyabildiğimizde, gerçek ihtiyaçlarımızı ve yolumuzu daha berrak görürüz.""";
+"3,Camdaki Kız,Gülseren Budayıcıoğlu,Öz Şefkat ve Özdeğer,""Başkalarının beklentilerini karşılamak için kendi sınırlarımızdan vazgeçtiğimizde, içimizdeki gerçek sesi duymaz oluruz.""";
+"4,Kral Kaybederse,Gülseren Budayıcıoğlu,Öz Şefkat ve Özdeğer,""Gerçek özgüven, kusursuz olma iddiasından değil, eksiklerimizle birlikte kendimizi kabul edebilmekten doğar.""";
+"5,Günahın Üç Rengi,Gülseren Budayıcıoğlu,Mutluluk,""Stres ve İyileşme"""",""""Vicdanın sesi susturulmaya çalışılsa da, doğruyu ve yanlışı ayırt etme duygusu insanın içinde hep canlı kalır.""""""";
+6,Anlaşılmak Şifadır,Gülseren Budayıcıoğlu,Öz Şefkat ve Özdeğer,İnsanın ruhundaki en derin yaralar bile yargılanmadan dinlendiğinde ve gerçekten anlaşıldığında iyileşmeye başlar.;
+"7,Görünmeyen Kadınlar,Gülseren Budayıcıoğlu,Anlam,""Varoluş ve Değerler"""",""""Kendi varlığını ve değerini başkalarının onayına bağlayan insan, zamanla kendi hayatının görünmez bir seyircisine dönüşür.""""""";
+"8,Madalyonun İçi,Gülseren Budayıcıoğlu,Farkındalık ve İç Dünya,""İnsan geçmişte yaşadığı kırgınlıkları ve acıları zamanla gömse de, doğru an geldiğinde o yaralar yeniden ses verir.""";
+"9,Kırmızı Pelerin,Gülseren Budayıcıoğlu,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Çocukluktan bugüne taşıdığımız görünmez yükleri fark edip dönüştürdüğümüzde, kendi hikâyemizi özgürce yazabiliriz.""""""";
+"10,Kendini Tüketmeden Yaşa,Beyhan Budak,Mutluluk,""Stres ve İyileşme"""",""""Herkesi memnun etmeye çalışırken kendini tüketen kişi, en sonunda kendi varlığını ve sınırlarını da unutur.""""""";
+"11,Senin Suçun Değil,Beyhan Budak,Mutluluk,""Stres ve İyileşme"""",Geçmişte yaşadığın her zorluğun ve başkalarının hatalarının ağırlığını suçluluk olarak omuzlarında taşımak zorunda değilsin.""";
+"12,Kendine İyi Davran Güzel İnsan,Beyhan Budak,Öz Şefkat ve Özdeğer,""Kendine iyi davranmak, kusursuz olmak değil""""";" düştüğünde kendine anlayışla ve şefkatle el uzatabilmektir."""
+"13,Mutluluğu Kaybettiğin Yerde Arama,Beyhan Budak,Mutluluk,""Stres ve İyileşme"""",""""Duygusal denge ve huzur dışarıda aranan tesadüfi bir şans değil, iç dünyamızda kurduğumuz bilinçli bir emektir.""""""";
+"14,Hayat Acemileri İçin Yaşam Rehberi,Beyhan Budak,Dayanıklılık,""Kabul ve Dönüşüm"""",Hayatın zorlukları karşısında yorulmak insani bir durumdur""""";" önemli olan durup nefes alabilmek ama tamamen vazgeçmemektir."""
+15,İnsan İnsana,Doğan Cüceloğlu,İletişim ve İlişkiler,Karşımızdaki insanı kendi kalıplarımıza sığdırmaya çalışmak yerine onu olduğu gibi görmek gerçek ilişkidir.;
+"16,Var Mısın?,Doğan Cüceloğlu,Anlam,""Varoluş ve Değerler"""",""""İnsan kendi hayatının seyircisi değil, niyetli ve sorumlu bir aktörü olduğunda varoluşunun anlamını bulur.""""""";
+"17,İletişim Donanımları,Doğan Cüceloğlu,İletişim ve İlişkiler,""İletişimde sözcüklerin ardındaki niyeti, beden dilini ve duygusal tonu fark etmek sağlıklı bağların temelidir.""";
+"18,İçimizdeki Çocuk,Doğan Cüceloğlu,Öz Şefkat ve Özdeğer,""Koşulsuz sevgi ve kabul görerek büyüyen çocuk, yetişkinlikte dünyaya güvenle ve merakla bakar.""";
+"19,Başarıya Götüren Aile,Doğan Cüceloğlu,Aile ve Ebeveynlik,""Aile içinde koşulsuz değer gören birey, yaşam boyu karşılaştığı engellere karşı daha dayanıklı olur.""";
+"20,İçimizdeki Biz,Doğan Cüceloğlu,Anlam,""Varoluş ve Değerler"""",""""Kendi kültürel köklerimizle ve ortak değerlerimizle kurduğumuz sağlıklı bağ, kimliğimizi derinleştirir.""""""";
+"21,Gerçek Özgürlük,Doğan Cüceloğlu,Öz Şefkat ve Özdeğer,""Başkalarının onayına bağımlı yaşamaktan kurtulduğumuzda, kendi iç sesimizle özgürce hareket edebiliriz.""";
+"22,Damdan Düşen Psikolog,Doğan Cüceloğlu,Hedef,""Disiplin ve Gelişim"""",""""Yaşadığımız sarsıcı deneyimler ve hatalar, içtenlikle sorgulandığında en derin hayat derslerine dönüşür.""""""";
+"23,Korku Kültürü,Doğan Cüceloğlu,Hedef,""Disiplin ve Gelişim"""",Korkunun yönettiği bir ortamda yaratıcılık ve samimiyet körelir""""";" güven ve cesaret ise insanı canlandırır."""
+"24,İMA,Sinan Canan,Farkındalık ve İç Dünya,""İnsan zihninin sınırlarını ve kapasitesini tanımak, dünyayı ve kendimizi daha derin bir farkındalıkla okumamızı sağlar.""";
+"25,İFA,Sinan Canan,Öğrenme,""Kaygı ve Eleştirel Düşünme"""",""""İnsan beyni hareket etmek, merak etmek ve anlamlı sosyal bağlar kurmak üzere tasarlanmıştır.""""""";
+"26,Hayatın Anlamı,Sinan Canan,Anlam,""Varoluş ve Değerler"""",""""Hayatın anlamı hazır sunulan bir formül değil""""";" merakla, deneyimle ve paylaşımla inşa edilen canlı bir keşiftir."""""""
+"27,Kendimi Keşfediyorum,Sinan Canan,Farkındalık ve İç Dünya,""Kendini keşfetme yolculuğu, otomatik alışkanlıkların dışına çıkıp kendi doğamızı ve potansiyelimizi sorgulamakla başlar.""";
+"28,İnsan Odaklı Liderlik,Sinan Canan,Hedef,""Disiplin ve Gelişim"""",""""İnsan doğasını ve duygusal ihtiyaçları anlayan bir liderlik yaklaşımı, ekip içinde güven ve yaratıcılığı besler.""""""";
+29,Unutulacak Şeyler,Sinan Canan,Farkındalık ve İç Dünya,Her bilgiyi zihinde tutmaya çalışmak yerine neyin gerçekten önemli olduğunu seçmek zihni rahatlatır.;
+"30,Mutlu Evlilik Psikolojisi,Nevzat Tarhan,İletişim ve İlişkiler,""Sağlıklı ve mutlu bir evlilik""""";" empati, saygı, açık iletişim ve birlikte büyüme isteğiyle güçlenir."""
+"31,Değerler Psikolojisi ve İnsan,Nevzat Tarhan,Anlam,""Varoluş ve Değerler"""",""""Paylaşılan değerler ve ahlaki duruş, bireyin kararlarına yön veren en sağlam iç pusuladır.""""""";
+"32,Mesnevi Terapi,Nevzat Tarhan,Dayanıklılık,""Kabul ve Dönüşüm"""",""""İçsel arayışları ve zorlukları bilgelikle anlamlandırmak, ruhsal bütünlüğe ve huzura kapı açar.""""""";
+"33,Duyguların Psikolojisi ve Duygusal Zeka,Nevzat Tarhan,Farkındalık ve İç Dünya,""Duygularımızı bastırmak yerine tanıyıp anlamlandırmak, duygusal zekânın ve sağlıklı tepkilerin temelidir.""";
+"34,İnanç Psikolojisi,Nevzat Tarhan,Dayanıklılık,""Kabul ve Dönüşüm"""",İnsan depresyon ve umutsuzluk gibi en zorlu dönemlerde bile anlam ve umut üretebildiğinde psikolojik sağlamlığını korur.""";
+"35,Mutluluk Psikolojisi ve Stresle Başa Çıkma,Nevzat Tarhan,Mutluluk,""Stres ve İyileşme"""",""""Kalıcı huzur ve stresle başa çıkma becerisi, anlamlı bir amaç ve zihinsel esneklikle gelişir.""""""";
+"36,Hayatın Hakkını Vermek,Acar Baltaş,Anlam,""Varoluş ve Değerler"""",""""Hayatın hakkını vermek, sahip olduğumuz potansiyeli ertelemeden bugünün sorumluluğunu üstlenmektir.""""""";
+"37,Hayalini Yorganına Göre Uzat,Acar Baltaş,Hedef,""Disiplin ve Gelişim"""",""""Gerçekçi hedefler ve ölçülü beklentiler kurmak, hayalleri ertelemeden adım adım hayata geçirmeyi kolaylaştırır.""""""";
+"38,Üstün Başarı,Acar Baltaş,Hedef,""Disiplin ve Gelişim"""",""""Üstün başarı, ani şanslardan değil""""";" öz disiplin, sürekli öğrenme ve tutarlı çabanın birikiminden doğar."""""""
+"39,Hayat En Çok İyileri Kırar,Acar Baltaş,Dayanıklılık,""Kabul ve Dönüşüm"""",İyi niyet ve duyarlılık güçlü bir değerdir""""";" ancak kırılmamak için sağlıklı sınırlar ve öz koruma da gerekir."""
+"40,İletişim Çatışmaları ve Empati,Üstün Dökmen,İletişim ve İlişkiler,""Empati kurmak, karşımızdakiyle tamamen aynı fikirde olmak değil""""";" onun dünyasına saygıyla adım atmaktır."""
+"41,Varolmak Gelişmek Uzlaşmak,Üstün Dökmen,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Kendini tanıyıp geliştirmek ve farklılıklarla sağlıklı uzlaşabilmek, insanı hem kendiyle hem çevresiyle barıştırır.""""""";
+"42,Durmak Cesareti,Kemal Sayar,Dayanıklılık,""Kabul ve Dönüşüm"""",Gürültülü bir dünyada durmayı bilmek ve kendi iç sesine kulak vermek büyük bir cesaret ister.""";
+"43,Yavaşla,Kemal Sayar,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Hayatın hızına kapılmadan durup nefes almak, iç sesimizi ve gerçek ihtiyaçlarımızı duymamızı sağlar.""""""";
+"44,Ruhun Labirentleri,Kemal Sayar,Farkındalık ve İç Dünya,""İnsanın depresyon dönemlerindeki karmaşık duygularını ve iç dünyasındaki çıkmazları sabırla anlamlandırması, kendine giden yolu aydınlatır.""";
+45,Ruhun Derin Yaraları,Kemal Sayar,Öz Şefkat ve Özdeğer,Depresyon ve derin duygusal yaralar şefkatle görüldüğünde ve yargılanmadan kabul edildiğinde iyileşme alanı açılır.;
+"46,Pembe Fili Düşünme,Zeynep Selvili,Dayanıklılık,""Kabul ve Dönüşüm"""",Bir düşünceyi zihinden kovmaya çalışmak onu daha görünür kılar""""";" önemli olan düşüncelerle sağlıklı bir ilişki kurmaktır."""
+"47,İnsan Olmak,Engin Geçtan,Farkındalık ve İç Dünya,""İnsan olmak, kendi iç dünyasının sorumluluğunu üstlenmek ve yaşamla sahici bir bağ kurabilmektir.""";
+"48,Psikanaliz ve Sonrası,Engin Geçtan,Farkındalık ve İç Dünya,""Bilinçdışı süreçleri ve geçmiş yaşantıların izlerini fark etmek, bugünkü davranışlarımızı daha derin bir içgörüyle anlamamızı sağlar.""";
+"49,Varoluş ve Psikiyatri,Engin Geçtan,Anlam,""Varoluş ve Değerler"""",""""Seçimlerimizin ve kaçışlarımızın farkına varmak, kendi hayatımızı biçimlendirmenin temelidir.""""""";
+"50,Çocuk Psikolojisi,Haluk Yavuzer,Aile ve Ebeveynlik,""Çocukluk döneminde kurulan sevgi ve güven ortamı, bireyin kişilik gelişiminde kalıcı izler bırakır.""";
+"51,Gençleri Anlamak,Haluk Yavuzer,İletişim ve İlişkiler,""Gençlerle sağlıklı bir bağ kurmanın yolu yargılamak ve dayatmak değil, onların dünyasını anlayışla dinlemektir.""";
+"52,Anne Olmak,Haluk Yavuzer,Aile ve Ebeveynlik,""Annelikte koşulsuz kabul, sabır ve duygusal erişilebilirlik, çocuğun içsel güven duygusunu besler.""";
+"53,Belirsizlikle Barışmak,Mehmet Zihni Sungur,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Belirsizliği tamamen ortadan kaldırmaya çalışmak yerine onunla sağlıklı bir ilişki kurmak, zihinsel esnekliği ve huzuru güçlendirir.""""""";
+"""54,Aşk Evlilik ve Sadakatsizlik,Mehmet Zihni Sungur,İletişim ve İlişkiler,""""Sağlıklı ve uzun soluklu bir ilişkide sevgi kadar açık iletişim, karşılıklı güven ve emek de belirleyicidir."""""";";
+"55,Beni Ödülle Cezalandırma,Özgür Bolat,Hedef,""Disiplin ve Gelişim"""",""""İçsel motivasyon ve merak, dışsal ödül ve baskılardan çok daha kalıcı bir öğrenme sağlar.""""""";
+"56,Sınav Çocukları,Özgür Bolat,Öğrenme,""Kaygı ve Eleştirel Düşünme"""",Sınavları yalnızca bir puan yarışı olarak görmek yerine öğrenme ve kendini tanıma sürecine dönüştürmek baskıyı azaltır.""";
+"57,Beni Övgüyle Utandırma,Özgür Bolat,Öz Şefkat ve Özdeğer,""Koşullu övgüler yerine çabayı ve samimiyeti gören bir yaklaşım, bireyin sağlıklı özdeğer geliştirmesini destekler.""";
+"58,Hepiniz Nasıl Mutlu Olursunuz,Özgür Bolat,Aile ve Ebeveynlik,""Aile içinde herkesin kendi duygularını ve ihtiyaçlarını özgürce ifade edebilmesi, ortak mutluluğun temelidir.""";
+59,İnternet ve Psikolojimiz,Erol Göka,Farkındalık ve İç Dünya,Dijital dünyanın hızı ve ekran alışkanlıkları içinde insanın kendi iç ritmini ve ruhsal dengesini koruması önemlidir.;
+"60,Varoluşun Psikiyatrisi,Erol Göka,Anlam,""Varoluş ve Değerler"""",""""İnsanın kendini ve yaşamı anlamlandırma çabası, ruhsal bütünlüğün ve derin farkındalığın temelidir.""""""";
+"61,Umuda İmkan Aramak,Erol Göka,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Zorlayıcı dönemlerde bile umudu canlı tutmak ve yeni anlam alanları açmak, insanı ayakta tutan en güçlü dayanaklardandır.""""""";
+"62,Nefs İlmi ve Rüyaların Dili,Mustafa Merter,Farkındalık ve İç Dünya,""İç dünyamızdaki sembolleri ve rüyaların dilini farkındalıkla okumak, özfarkındalığı ve ruhsal bütünlüğü derinleştirir.""";
+"63,Hazdan Bağımlılığa,Tayfun Uzbay,Hedef,""Disiplin ve Gelişim"""",""""Anlık haz döngülerini fark etmek, sağlıklı alışkanlıklar ve öz denetim geliştirmenin ilk adımıdır.""""""";
+"64,Görünmeyen Beyin,Tayfun Uzbay,Farkındalık ve İç Dünya,""Bilinçli farkındalığımızın gerisinde işleyen nörobiyolojik süreçleri kavramak, karar ve duygularımızı daha iyi anlamamızı sağlar.""";
+"65,İnsanlar ve Yanılgılar,Tayfun Uzbay,Öğrenme,""Kaygı ve Eleştirel Düşünme"""",""""Zihinsel kestirmeler ve yanlış inanışlar yerine bilimsel kanıt ve eleştirel bakışla değerlendirme yapmak yanılgıları azaltır.""""""";
+"66,Terapide Psikolojik Esneklik,İbrahim Bilgen,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Terapi sürecinde ve depresyon gibi zorlayıcı dönemlerde duygu ve düşüncelerle savaşmak yerine onları kabul edip değerlerimize odaklanmak"""" zihni özgürleştirir.""";
+"67,Benim Hayatım Hep Böyle mi Geçecek?,İbrahim Bilgen,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Geçmişin döngülerini fark edip bugünün kontrolünü elimize aldığımızda, yaşam hikâyemizin yönünü yeniden çizebiliriz.""""""";
+"68,İyi Beni Bulur,Hakan Mengüç,Farkındalık ve İç Dünya,""İçimizdeki iyiliği ve samimi niyeti koruduğumuzda, doğru insanlar ve anlamlı deneyimler bizi bulur.""";
+"69,Hiçbir Karşılaşma Tesadüf Değildir,Hakan Mengüç,Farkındalık ve İç Dünya,""Yaşamda karşımıza çıkan her insan ve olay, farkındalıkla bakıldığında bize kendi içimize dair bir mesaj taşır.""";
+"70,Her Şey Vaktini Bekler,Hakan Mengüç,Dayanıklılık,""Kabul ve Dönüşüm"""",""""Zorlamadan ve sabırsızlanmadan akışa güvenmek, her şeyin olgunlaşıp kendi vaktinde gerçekleşmesini sağlar.""""""";
